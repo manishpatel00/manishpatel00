@@ -1,57 +1,47 @@
-<div align="center">
+![GitLab Contributor Stats](https://contributors.gitlab.com/users/manishpatel00/banner.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=blur&height=170&color=0:0f172a,45:312e81,100:111827&text=MANISH%20KUMAR&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Open%20Source&descAlignY=68&descSize=14" alt="Manish Kumar" />
-
-<p>
-  <a href="https://www.linkedin.com/in/manishpatel005"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://x.com/M_a_n_i_s_h_P"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="mailto:manishpatel953249@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://manishdevin.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=manishpatel00&style=flat-square&color=312e81&label=Profile+views" alt="Profile views" />
-
-</div>
-
----
-
-### About Me
-
-
-| | |
-|---|---|
-| **Current** | AI Engineer at Shipd AI (Datacurve, YC W24)<br/>Software Engineering Fellow at Hash |
-| **Open Source** | omegaUp, FOSSASIA Eventyay, CNCF Meshery, CNCF KubeEdge |
-| **Community** | Supabase SupaSquad, AWS Student Builder Group Leader, HackerRank Campus Crew |
-| **Recognition** | Winner, Gemini Builds and HackDays Prayagraj (MLH)<br/>Global Rank #25, HackerRank Orchestrate<br/>National Rank #67, Tata Steel AI Hackathon<br/>INSPIRE Scholar, Dept. of Science & Technology, Govt. of India |
----
 
 ### Open Source
 
-| Project | Contributions |
-|---|---|
-| [omegaUp](https://github.com/omegaup/omegaup) | SQL and cron optimization, transaction-safety fixes, Vue 3 migration, CSP and CI fixes |
-| [FOSSASIA Eventyay](https://github.com/fossasia/eventyay) | DRF validation fixes, multi-tenant scoping, cart and bundle integrity |
-| [CNCF Meshery](https://github.com/meshery/meshery)  | CRA to Vite migration, ESLint 9 compatibility, CLI and CloudHub logging |
+| Organization | Contributions |
+| :--- | :--- |
+| [GitLab](https://gitlab.com/gitlab-org) | 150+ merged MRs across 16 projects · Level 4 · Top 5 Community Contributor - Delivered 32 merged MRs in milestone 19.7, including 23 in the GitLab monolith.|
+| [omegaUp](https://github.com/omegaup/omegaup) | 35+ merged PRs · Vue 3 migration, backend reliability, CI optimization |
+| [FOSSASIA](https://github.com/fossasia) | 5+ merged PRs · API validation, ticketing infrastructure |
+| [pgmoneta](https://github.com/pgmoneta/pgmoneta) | 15+ merged PRs · PostgreSQL backup, memory safety, CLI tooling |
 
----
+### Experience
 
-### Languages and Tools
+- **Shipd AI (DataCurve, YC W24)** - SWE Contributor
+- **Wyreflow Technologies** - Backend Developer Intern
+- **Hash** - Software Engineering Fellow
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,react,nextjs,vue,nodejs,tailwind,postgres,supabase,docker,githubactions,gcp,git" alt="Skills" />
+### Projects
 
----
+- **[OneCLI-AgentVault](https://github.com/manishpatel00/OneCLI-AgentVault)** - Secure credential gateway for AI agents.
+- **[SAVIOUR.OS](https://github.com/manishpatel00/SAVIOUR.OS)** - Multi-agent productivity and workflow automation.
+- **[Error404 UI](https://github.com/manishpatel00/Error404-UI)** - Open-source React component library and CLI.
 
-### Featured Projects
+### Engineering Stack
 
-| Project | What it does | Stack |
-|---|---|---|
-| [SAVIOUR.OS](https://github.com/manishpatel00/SAVIOUR.OS) | Five coordinated agents predict missed deadlines and build recovery plans | React, Gemini 2.5 Flash, Firebase, Cloud Run |
-| [PolyMind](https://github.com/manishpatel00/PolyMind) | Four-agent research swarm with CrossRef-verified citations | Next.js, LangGraph, PostgreSQL |
-| [OneCLI-AgentVault](https://github.com/manishpatel00/OneCLI-AgentVault) | Credential gateway so agents never see raw keys | TypeScript, Node.js, AES-256 |
-| [SigNoz SRE Copilot](https://github.com/manishpatel00/signoz-sre-copilot) | Agents diagnose and remediate incidents via MCP and OpenTelemetry | Python, CrewAI, MCP |
-| [Error404 UI](https://github.com/manishpatel00/Error404-UI) | 19+ animated 404 templates and a CLI for React | Next.js, MDX, Playwright |
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 
+### Recognition
 
+## 🏅 Achievements & Community
 
-</div>
+- **Hackathon Winner:** Gemini Builds Hackathon (MLH) & HackDays Prayagraj Hackathon (MLH)
+- **Global Rank 25 (Top 0.2%):** HackerRank Orchestrate AI Agent Hackathon
+- **Rank 67 (Top 1%):** Tata Steel AI Hackathon *(10,100+ participants)*
+- **INSPIRE Scholar:** Ministry of Science and Technology Government of India
+- **Community:** Supabase SupaSquad Contributor & Event Speaker · AWS Student Builder Group Leader · HackerRank Campus Crew Member
+
