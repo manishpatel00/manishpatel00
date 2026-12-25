@@ -1,3 +1,9 @@
+[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/manishpatel00)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishpatel005/)
+[![X Badge](https://img.shields.io/badge/@M__a__n__i__s__h__P-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/M_a_n_i_s_h_P)
+
+
+
 ![GitLab Contributor Stats](https://contributors.gitlab.com/users/manishpatel00/banner.svg)
 
 
