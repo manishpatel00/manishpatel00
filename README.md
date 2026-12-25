@@ -1,5 +1,6 @@
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/manishpatel00)
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manishpatel005/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMS4xNUMwIC41MS41MyAwIDEuMTggMGgxMy42NEMxNS40NyAwIDE2IC41MSAxNiAxLjE1djEzLjdjMCAuNjQtLjUzIDEuMTUtMS4xOCAxLjE1SDEuMThDLjUzIDE2IDAgMTUuNDkgMCAxNC44NXpNNC45NCAxMy4zOVY2LjE3SDIuNTR2Ny4yMnpNMy43NCA1LjE4Yy44NCAwIDEuMzYtLjU1IDEuMzYtMS4yNS0uMDItLjcxLS41Mi0xLjI1LTEuMzQtMS4yNVMyLjQgMy4yMiAyLjQgMy45M2MwIC43LjUyIDEuMjUgMS4zMyAxLjI1ek04LjY1IDEzLjM5VjkuMzZjMC0uMjIuMDItLjQzLjA4LS41OS4xNy0uNDMuNTctLjg4IDEuMjMtLjg4Ljg3IDAgMS4yMi42NiAxLjIyIDEuNjR2My44NmgyLjRWOS4yNWMwLTIuMjItMS4xOC0zLjI1LTIuNzYtMy4yNS0xLjI3IDAtMS44NS43LTIuMTcgMS4xOXYuMDJoLS4wMmwuMDItLjAyVjYuMTdoLTIuNGMuMDMuNjggMCA3LjIyIDAgNy4yMnoiLz48L3N2Zz4%3D)](https://www.linkedin.com/in/manishpatel005/)
+[![Email](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:manishpatel953249@gmail.com)
 [![X Badge](https://img.shields.io/badge/@M__a__n__i__s__h__P-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/M_a_n_i_s_h_P)
 
 
